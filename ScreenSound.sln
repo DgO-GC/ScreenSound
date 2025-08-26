@@ -1,0 +1,45 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.13.35825.156
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ScreenSound", "ScreenSound\ScreenSound.csproj", "{DBED0A95-40B8-404A-9CEE-98CA6E7E3163}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "TesteAula1", "TesteAula1", "{02EA681E-C7D8-13C7-8484-4AC65E1B71E8}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TesteAula1", "TesteAula1\TesteAula1.csproj", "{ABFAA271-EF2C-48DD-914A-F6FA3CDA030A}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "TesteAula4", "TesteAula4", "{FDCC0AFF-82D0-4678-959D-C4B7DF5FAB47}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TesteAula4", "TesteAula4\TesteAula4.csproj", "{1E6E9542-32FB-4250-A3FF-3E4E346E5924}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{DBED0A95-40B8-404A-9CEE-98CA6E7E3163}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{DBED0A95-40B8-404A-9CEE-98CA6E7E3163}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{DBED0A95-40B8-404A-9CEE-98CA6E7E3163}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{DBED0A95-40B8-404A-9CEE-98CA6E7E3163}.Release|Any CPU.Build.0 = Release|Any CPU
+		{ABFAA271-EF2C-48DD-914A-F6FA3CDA030A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{ABFAA271-EF2C-48DD-914A-F6FA3CDA030A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{ABFAA271-EF2C-48DD-914A-F6FA3CDA030A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{ABFAA271-EF2C-48DD-914A-F6FA3CDA030A}.Release|Any CPU.Build.0 = Release|Any CPU
+		{1E6E9542-32FB-4250-A3FF-3E4E346E5924}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{1E6E9542-32FB-4250-A3FF-3E4E346E5924}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{1E6E9542-32FB-4250-A3FF-3E4E346E5924}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{1E6E9542-32FB-4250-A3FF-3E4E346E5924}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{ABFAA271-EF2C-48DD-914A-F6FA3CDA030A} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
+		{1E6E9542-32FB-4250-A3FF-3E4E346E5924} = {FDCC0AFF-82D0-4678-959D-C4B7DF5FAB47}
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {DB3EAAFD-14A6-4ACB-A0AE-EF7FB25EFDE8}
+	EndGlobalSection
+EndGlobal
